@@ -45,8 +45,10 @@ def custo_aresta(grafo:Grafo,e:TrechoViario,veiculo:Veiculo,ctx:ContextoClima,
     if passada not in (1,2): raise ValueError("Passada inválida")
     def bloqueia(motivo): return Custo(inf,inf,bloqueio=motivo)
     p = veiculo.perfil
-    avisos = []
+    avisos = list(e.avisos_etl)
     if not e.acesso_permitido: return bloqueia("acesso")
+    if e.usos_permitidos is not None and not veiculo.usos <= e.usos_permitidos:
+        return bloqueia("acesso_uso")
     for nome,limite,real in (
         ("altura",e.altura_max_m,p.altura_m),("largura",e.largura_max_m,p.largura_m),
         ("peso",e.peso_max_t,p.peso_t),("comprimento",e.comprimento_max_m,p.comprimento_m)):

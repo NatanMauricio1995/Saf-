@@ -1,0 +1,21 @@
+{
+  "grafo_integridade_sha256": "ok",
+  "recarga_grafo": "ok",
+  "bloqueio_operacional": "ok",
+  "sqlite_integridade": "ok",
+  "fts_consulta_generica_contagem": 71196,
+  "objetos_grafo_confirmados": {
+    "nos": 107951,
+    "arestas": 211261,
+    "restricoes": 104
+  },
+  "diagnostico": {
+    "tipo": "DIAGNOSTICO MODO SIMPLES; não é rota segura",
+    "encontrado": true,
+    "arestas_a_star": 15,
+    "arestas_dijkstra": 15,
+    "custo_a_star_s": 29.09031,
+    "custo_dijkstra_s": 29.09031,
+    "custos_iguais": true
+  }
+}

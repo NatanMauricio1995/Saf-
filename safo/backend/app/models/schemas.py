@@ -74,7 +74,11 @@ class TrechoViario:
     perfil_altitude_m: tuple[float,...] = ()
     fonte_relevo: str = "TESTE"
     osm_way_id: str | None = None
+    usos_permitidos: frozenset[Uso] | None = None
+    avisos_etl: tuple[str,...] = ()
     def __post_init__(self):
+        if self.usos_permitidos is not None and not self.usos_permitidos <= frozenset(Uso):
+            raise ValueError("Uso da via inválido")
         if not isfinite(self.comprimento_m) or self.comprimento_m <= 0:
             raise ValueError("Comprimento inválido")
         for v in (self.inclinacao_subida_pct,self.inclinacao_descida_pct):

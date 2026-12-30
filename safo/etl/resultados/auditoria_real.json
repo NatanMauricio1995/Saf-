@@ -1,0 +1,99 @@
+{
+  "manifest": {
+    "ambiente": "DADOS_REAIS_DIAGNOSTICO",
+    "operacional": false,
+    "motivos_nao_operacional": [
+      "CT15_rampas_nao_validadas",
+      "curvatura_giros_nao_validada",
+      "licencas_combinadas_pendentes",
+      "poligonos_DFC_ausentes",
+      "pontos_DFC_ausentes"
+    ],
+    "fonte_osm": "Geofabrik/OSM",
+    "osm": {
+      "osm_sha256": "4b7810615fc6048c94c54749b0162bcad541c56da9e7b9506f73dd7c30813f12",
+      "limite_sha256": "e727af17dce040c5f356ebf66015951dfa851e3ae1eced55afe7dad0840cb910",
+      "timestamp_osm": "2026-12-29T21:22:51Z",
+      "buffer_m": 500,
+      "vias_incompletas_descartadas": 0
+    },
+    "risco_estado": "AUSENTE_NAO_SIGNIFICA_SEM_RISCO",
+    "pontos_estado": "AUSENTE_NAO_SIGNIFICA_NAO_EXISTE",
+    "tiles_dem": [
+      {
+        "arquivo": "S23W044_FABDEM_V1-2.tif",
+        "sha256": "98ee1ec266d7f26d0a277d4bd4db4b74d60e33acce9c452f818f8ec9a1235dc7"
+      },
+      {
+        "arquivo": "S23W043_FABDEM_V1-2.tif",
+        "sha256": "0dc94570758c434833744e454de8a2511318ac12a363ee600c2a129c08f97ecc"
+      }
+    ],
+    "cnefe_sha256": "87818f4e95a1f44d636dede8a7d59144b6acc3bfd27293329e59893e397ff962",
+    "riscos_sha256": null,
+    "pontos_sha256": null,
+    "licencas": {
+      "osm": "ODbL",
+      "FABDEM": "CC BY-NC-SA 4.0",
+      "CNEFE": "dados públicos IBGE; conferir termos de redistribuição",
+      "DFC": "não aferida"
+    },
+    "credito": "© OpenStreetMap contributors; IBGE; FABDEM V1-2, University of Bristol/Copernicus"
+  },
+  "topologia": {
+    "nos": 107951,
+    "arestas_dirigidas": 211261,
+    "vias_osm_distintas": 7508,
+    "comprimento_dirigido_km": 3995.768,
+    "restricoes_compiladas": 104,
+    "zonas_risco": 0,
+    "pontos_seguros": 0,
+    "componentes_fracos": 35,
+    "maior_componente_fraco_nos": 107023,
+    "arestas_acesso_habilitado": 206084,
+    "arestas_algum_limite_dimensional_desconhecido": 211261,
+    "arestas_curvatura_desconhecida": 2806,
+    "arestas_pavimento_desconhecido": 185062
+  },
+  "recorte_audit": {
+    "segmentos_fora_ou_cruzando_limite": 84892,
+    "vias_nao_motoraveis_ou_nao_modeladas": 1278,
+    "vias_privadas_ou_areas_excluidas": 92,
+    "sentido_indefinido_excluido": 1
+  },
+  "conversoes": {
+    "relacoes_resolvidas": 104,
+    "fora_grafo": 40,
+    "via_fora_grafo": 1,
+    "arestas_quarentena_conversao": 0
+  },
+  "relevo": {
+    "arestas_rampa_estimada": 208402,
+    "arestas_rampa_desconhecida": 2859,
+    "arestas_ponte_tunel_interpoladas": 742
+  },
+  "riscos": {},
+  "enderecos": {
+    "lidos": 159371,
+    "validos_municipio": 159371,
+    "fora_do_limite": 197,
+    "coordenada_invalida": 0,
+    "sem_logradouro": 0,
+    "indexados": 121919,
+    "deduplicados": 37255,
+    "vias_nomeadas_osm_indexadas": 3204,
+    "cnefe_sha256": "87818f4e95a1f44d636dede8a7d59144b6acc3bfd27293329e59893e397ff962",
+    "indice_sha256": "e2c055e49933714f6cb4f29783d093c114b26ada3b7338f8ca6dc337bda0f8fe"
+  },
+  "teste_integracao": {
+    "tipo": "DIAGNOSTICO MODO SIMPLES; não é rota segura",
+    "encontrado": true,
+    "arestas_a_star": 15,
+    "arestas_dijkstra": 15,
+    "custo_a_star_s": 29.09031,
+    "custo_dijkstra_s": 29.09031,
+    "custos_iguais": true
+  },
+  "duracao_etapas_executadas_s": 18.74,
+  "grafo_sha256": "ba0039cb9ac1f196cf0f6c51ac417184bff33a490f9707cd7fbdf0ae750ee344"
+}

@@ -1,6 +1,6 @@
 # Documentação de Especificação de Software — Safô
 
-> Cópia da especificação fornecida. Para as decisões aprovadas em 30/12/2026 que têm precedência nesta etapa, consulte [decisoes_etapa_1.md](decisoes_etapa_1.md). A microcopy crítica foi atualizada. Nenhum ETL/API/mobile foi implementado.
+> Cópia da especificação fornecida. Para as decisões aprovadas em 30/12/2026 que têm precedência nesta etapa, consulte [decisoes_etapa_1.md](decisoes_etapa_1.md). A microcopy crítica foi atualizada. ETL real de diagnóstico implementado na Etapa 2; consulte o registro [decisoes_etapa_2.md](decisoes_etapa_2.md). Nenhuma API/mobile foi implementada.
 
 **Subtítulo (PT-BR):** Safô — Rotas Seguras · Petrópolis
 

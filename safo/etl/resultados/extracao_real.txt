@@ -1,0 +1,3 @@
+/workspace/scratch/09a2ba946494/safo/etl/osm_extract.py:7: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  b=transform(FROM_M,transform(TO_M,boundary(limite)).buffer(buffer_m)).bounds
+Recorte: 12919 vias, 232810 nós, 145 relações; 60.6 s
