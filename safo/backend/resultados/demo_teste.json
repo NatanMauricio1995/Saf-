@@ -1,0 +1,28 @@
+{
+  "ambiente": "TESTE — grafo, zonas e ponto fictícios; telefones oficiais",
+  "nivel_retido": 3,
+  "idade_cemaden_min": 240.0,
+  "estado_cemaden": "vencido",
+  "segunda_passada": 2,
+  "arestas_TESTE": [
+    "TESTE-AB"
+  ],
+  "custo_ponderado_s": 102.0,
+  "ETA_s": 2.0,
+  "exige_ciencia": true,
+  "nao_saia_agora": true,
+  "avisos_dimensoes": {
+    "TESTE-AB": [
+      "limite_desconhecido:altura",
+      "limite_desconhecido:largura",
+      "limite_desconhecido:peso",
+      "limite_desconhecido:comprimento",
+      "clima_contingencia"
+    ]
+  },
+  "ponto_seguro": "nenhum_ponto_alcancavel",
+  "telefones_emergencia": {
+    "Defesa Civil": "199",
+    "Bombeiros": "193"
+  }
+}

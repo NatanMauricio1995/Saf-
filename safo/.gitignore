@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+etl/data/raw/
+etl/data/processed/
+*.osm.pbf
+*.tif
+*.gpkg

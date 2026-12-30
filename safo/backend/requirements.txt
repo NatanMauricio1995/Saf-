@@ -1,0 +1,2 @@
+# Etapa 1: motor sem dependências de execução externas.
+# Dependências de desenvolvimento em requirements-dev.txt.
